@@ -71,7 +71,7 @@ simplicity i will not be using any type of keyword, just operators.
         - / | div a number and gets result
         - % | div a number and gets remainder
         - ** | the same as python
-        - // | applies square root
+        - // | applies the root operation
     - etc:
         - {} | creates a block of code that is at the
         same time a scope, a function, an array, a closure and hash table.
