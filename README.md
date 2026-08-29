@@ -34,8 +34,7 @@ simplicity i will not be using any type of keyword, just operators.
         - **\<alias>** | name for a \<value>
         - **#\<alias>** | creates private alias
         - = | appends value to a given alias
-        - -> | appends a function to a given alias, the
-        alias is at the same time the var name and the
+        - -> | appends a lazy evaluated, argument  based value (just like a function)
         arg name and can works as an way of defining different
         flow paths.
         Ex.:
@@ -57,7 +56,7 @@ simplicity i will not be using any type of keyword, just operators.
             a :: {
                 10 -> (println 10)
                 2 -> (println 2)
-                { ? -> (println "none") }
+                ? -> (println "none")
             }
             ```
         - \{ ? \-\> **\<value\>** \} | lambda (this should be obvious since everything is just an operator or alias, the '?' acts as both an operator and alias at the same time, it is the default return value for a keratin and can be both lazy evaluated or strict evaluated)
@@ -96,7 +95,7 @@ simplicity i will not be using any type of keyword, just operators.
     1. a return value is just anything at the end of the closure
 
 I (migke again) really do not know exactly in which dialect of c this language
-will be defined, but probably will be on something between c99 and ISO c for
+will be defined, but probably will be on something between C99 and ISO C for the
 best hardware compatibility.
 
 - TODO:
