@@ -129,5 +129,5 @@ best hardware compatibility.
     only handle files at its base, so no windows support for now.
 
 # TODO
-- [ ] implement free interpretation in vm
-- [ ] implement alloc interpretation in vm
+- [X] implement free interpretation in vm
+- [X] implement alloc interpretation in vm
