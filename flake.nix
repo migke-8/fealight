@@ -1,5 +1,5 @@
 {
-  description = "A very basic flake";
+  description = "A flake for developing the Fealight language";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
@@ -16,11 +16,14 @@
   in {
     devShells.${system}.default = pkgs.mkShell {
       packages = with pkgs; [
+        scala-next
         musl
+        gcc
         gdb
       ];
       shellHook = ''
-          echo "C dev env ready!"
+          echo "Fealight development enviroment ready!"
+          echo "Do not need to be perfect!"
       '';
     };
   };

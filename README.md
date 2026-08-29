@@ -127,3 +127,7 @@ best hardware compatibility.
     Output and input will be very hard to implement using cross platform ways
     of defining so, because the intention here is to make a POSIX tool that
     only handle files at its base, so no windows support for now.
+
+# TODO
+- [ ] implement free interpretation in vm
+- [ ] implement alloc interpretation in vm
