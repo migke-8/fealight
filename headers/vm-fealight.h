@@ -30,9 +30,9 @@ typedef enum {
   THREAD_STRING,
   THREAD_FUNCTION,
   KERATIN_THREAD
-} Thread;
+} FL_Thread;
 typedef struct {
-  Thread thread;
+  FL_Thread thread;
   Value strands;
 } Feather;
 struct Keratin {
@@ -262,7 +262,6 @@ void exec(Instruction insts[], Value stack_size) {
     vm.ip++;
   }
 }
-inline Instruction getExit() { return (Instruction){0, .type = EXIT}; }
 Instruction make_instruction(int type, RegisterIndex registerIndex,
                              Value word) {
   Instruction i;

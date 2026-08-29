@@ -1,4 +1,4 @@
-# Fealight - A simple single header language implementation
+# Fealight - A simple 'single' header language as a library implementation
 
 In this language everything is a keratin, a concept that is far more different
 than any other type of construct known in normal programming languages.
@@ -46,8 +46,8 @@ simplicity i will not be using any type of keyword, just operators.
         - **: \<alias>** | creates a immutable reference
         - **"\<String>"** | creates a string
     - turing complete:
-        \<Bool> ?=> \<Unit> | a loop
-        - **\<alias>** = **\<Number>**;**\<Number>**;**\<Number>** => **\<Unit\>** | a loop using the first number as a start index, the second as the end and the last one as the 
+        - \<Bool> ?=> \<Unit> | a loop
+        - **\<alias>** = **\<Number>**;**\<Number>**;**\<Number>** => **\<Unit\>** | a loop using the first number as a start index, the second as the end and the last one as the step
         - ? | "if" operator and return value alias
         - : | "else" operator
         - :: | pattern matching start (works together with function defs).
@@ -60,7 +60,7 @@ simplicity i will not be using any type of keyword, just operators.
                 { ? -> (println "none") }
             }
             ```
-        - \{?\-\>**\<value\>**\} | lambda
+        - \{ ? \-\> **\<value\>** \} | lambda (this should be obvious since everything is just an operator or alias, the '?' acts as both an operator and alias at the same time, it is the default return value for a keratin and can be both lazy evaluated or strict evaluated)
         - && | short circuit and boolean op
         - || | short circuit or boolean op
         - ! | not

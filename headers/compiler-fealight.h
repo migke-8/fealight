@@ -2,11 +2,11 @@
 #include <stdlib.h>
 #ifndef FEALIGHT_COMPILER
 
-// *** INCLUDES ***
+/* *** INCLUDES *** */
 #include "general-fealight.h"
 #define FEALIGHT_GENERAL
 
-// *** LEXER TYPES ***
+/* *** LEXER TYPES *** */
 typedef enum {
   TOKEN_ALIAS,
   TOKEN_DELIMITER,
@@ -33,7 +33,7 @@ typedef struct Tree_Node {
  * *********************************************************
  */
 
-void alias(String *code, String *out) {
+void fl_alias(String *code, String *out) {
   char *current = out->content;
   while (!isspace(code->content[0])) {
     current[0] = code->content[0];
@@ -41,7 +41,7 @@ void alias(String *code, String *out) {
     (*code->content)++;
   }
 }
-void token(String *code, Token *out) {
+void fl_token(String *code, Token *out) {
   Token result = {0};
   switch (code->content[0]) {
   case '{':
@@ -64,7 +64,7 @@ void token(String *code, Token *out) {
     do {
       String res = str((char[512]){0});
       out->content = res.content;
-      alias(code, &res);
+      fl_alias(code, &res);
     } while (0);
     break;
   }
@@ -89,7 +89,6 @@ Token *tokenize(char *code) {
   }
   return result;
 }
-Tree_Node *parse(Token *token) {}
 
 /*
  * ********************************************************
@@ -99,5 +98,6 @@ Tree_Node *parse(Token *token) {}
  * *********************************************************
  */
 
-Instruction *compile(char *code) {}
+void fl_parse(Token *token, Tree_Node *out) {  }
+Instruction *fl_compile(Tree_Node* root) {  }
 #endif // !FEALIGHT_COMPILER
