@@ -1,9 +1,8 @@
+#ifndef FEALIGHT_COMPILER
+/* *** INCLUDES *** */
+#include "./general-fealight.h"
 #include <ctype.h>
 #include <stdlib.h>
-#ifndef FEALIGHT_COMPILER
-
-/* *** INCLUDES *** */
-#include "general-fealight.h"
 #define FEALIGHT_GENERAL
 
 /* *** LEXER TYPES *** */
@@ -21,7 +20,7 @@ typedef struct Token {
 /* *** PARSER TYPES *** */
 #define KERATIN_NODE(P) (BOX(KERATIN_VAL, P))
 typedef struct Tree_Node {
-  UI64 value;
+  UIL value;
   struct Tree_Node *children;
 } Tree_Node;
 
@@ -71,7 +70,7 @@ void fl_token(String *code, Token *out) {
   *out = result;
 }
 Token *tokenize(char *code) {
-  UI64 resultSize = 64;
+  UIL resultSize = 64;
   Token *result = malloc(resultSize);
   Token *current = result;
 
